@@ -1,0 +1,112 @@
+[
+  {
+    "Id": 1,
+    "Type": "Income",
+    "Amount": 25000.00,
+    "Category": "Зарплата",
+    "Subcategory": "",
+    "Date": "2026-11-05T00:00:00",
+    "PaymentMethod": "BankTransfer",
+    "Comment": "Зарплата за жовтень"
+  },
+  {
+    "Id": 2,
+    "Type": "Expense",
+    "Amount": 8000.00,
+    "Category": "Житло",
+    "Subcategory": "Оренда",
+    "Date": "2026-11-06T00:00:00",
+    "PaymentMethod": "BankTransfer",
+    "Comment": "Оренда квартири"
+  },
+  {
+    "Id": 3,
+    "Type": "Expense",
+    "Amount": 1250.50,
+    "Category": "Їжа",
+    "Subcategory": "Супермаркет",
+    "Date": "2026-11-10T00:00:00",
+    "PaymentMethod": "Card",
+    "Comment": "Продукти на тиждень"
+  },
+  {
+    "Id": 4,
+    "Type": "Expense",
+    "Amount": 400.00,
+    "Category": "Транспорт",
+    "Subcategory": "Метро",
+    "Date": "2026-11-15T00:00:00",
+    "PaymentMethod": "Card",
+    "Comment": "Проїзний"
+  },
+  {
+    "Id": 5,
+    "Type": "Income",
+    "Amount": 25000.00,
+    "Category": "Зарплата",
+    "Subcategory": "",
+    "Date": "2026-12-05T00:00:00",
+    "PaymentMethod": "BankTransfer",
+    "Comment": "Зарплата за листопад"
+  },
+  {
+    "Id": 6,
+    "Type": "Expense",
+    "Amount": 8000.00,
+    "Category": "Житло",
+    "Subcategory": "Оренда",
+    "Date": "2026-12-06T00:00:00",
+    "PaymentMethod": "BankTransfer",
+    "Comment": "Оренда квартири"
+  },
+  {
+    "Id": 7,
+    "Type": "Expense",
+    "Amount": 1890.75,
+    "Category": "Їжа",
+    "Subcategory": "Супермаркет",
+    "Date": "2026-12-07T00:00:00",
+    "PaymentMethod": "Card",
+    "Comment": ""
+  },
+  {
+    "Id": 8,
+    "Type": "Expense",
+    "Amount": 85.00,
+    "Category": "Їжа",
+    "Subcategory": "Кава",
+    "Date": "2026-12-08T00:00:00",
+    "PaymentMethod": "Cash",
+    "Comment": "Кава біля КПІ"
+  },
+  {
+    "Id": 9,
+    "Type": "Expense",
+    "Amount": 1200.00,
+    "Category": "Розваги",
+    "Subcategory": "Концерт",
+    "Date": "2026-12-09T00:00:00",
+    "PaymentMethod": "Card",
+    "Comment": "Квитки на концерт"
+  },
+  {
+    "Id": 10,
+    "Type": "Expense",
+    "Amount": 650.00,
+    "Category": "Розваги",
+    "Subcategory": "Кіно",
+    "Date": "2026-12-11T00:00:00",
+    "PaymentMethod": "Card",
+    "Comment": "Кіно з друзями"
+  },
+  {
+    "Id": 11,
+    "Type": "Income",
+    "Amount": 1500.00,
+    "Category": "Подарунки",
+    "Subcategory": "",
+    "Date": "2026-12-10T00:00:00",
+    "PaymentMethod": "Cash",
+    "Comment": "Подарунок від бабусі"
+  }
+]

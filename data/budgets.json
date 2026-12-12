@@ -1,0 +1,14 @@
+[
+  {
+    "Category": "Їжа",
+    "MonthlyLimit": 4000.00
+  },
+  {
+    "Category": "Розваги",
+    "MonthlyLimit": 1500.00
+  },
+  {
+    "Category": "Транспорт",
+    "MonthlyLimit": 600.00
+  }
+]
